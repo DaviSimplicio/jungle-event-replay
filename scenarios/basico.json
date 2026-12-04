@@ -1,0 +1,18 @@
+{
+  "providerId": "provider-demo",
+  "gameId": "game-1",
+  "wallets": [
+    {"walletId": "7d3c1f6e-2b1a-4c58-9a10-1b6f0f6d0a11", "playerId": "player-1", "currency": "BRL", "opening": "100.00"},
+    {"walletId": "0a8e4b22-6a77-4f0e-8d55-5f3c2d9b7e22", "playerId": "player-2", "currency": "BRL", "opening": "20.00"}
+  ],
+  "transactions": [
+    {"ref": "t1", "wallet": 0, "kind": "BET", "amount": "30.00", "round": "r1"},
+    {"ref": "t2", "wallet": 0, "kind": "WIN", "amount": "50.00", "round": "r1", "reference": "t1"},
+    {"ref": "t3", "wallet": 0, "kind": "BET", "amount": "10.00", "round": "r2"},
+    {"ref": "t4", "wallet": 0, "kind": "REFUND", "amount": "10.00", "round": "r2", "reference": "t3"},
+    {"ref": "t5", "wallet": 0, "kind": "ROLLBACK", "amount": "10.00", "round": "r2", "reference": "t3"},
+    {"ref": "t6", "wallet": 1, "kind": "BET", "amount": "25.00", "round": "r3"},
+    {"ref": "t7", "wallet": 1, "kind": "BET", "amount": "15.00", "round": "r4"},
+    {"ref": "t8", "wallet": 1, "kind": "ROLLBACK", "amount": "14.00", "round": "r4", "reference": "t7"}
+  ]
+}
